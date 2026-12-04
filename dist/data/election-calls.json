@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "electionYear": 2026,
-  "checkedAt": "2026-12-04T10:00:08.027Z",
+  "checkedAt": "2026-12-04T18:49:28.670Z",
   "sourceStatus": "source-backed calls",
   "sources": [
     {
@@ -26,7 +26,7 @@
       "name": "Election Monitor community desk",
       "url": "https://raw.githubusercontent.com/lakerainier/election-monitor/main/data/state.json",
       "status": "ok",
-      "winnerCount": 114
+      "winnerCount": 115
     }
   ],
   "winners": {
@@ -577,6 +577,14 @@
     "MI-10": {
       "party": "D",
       "name": "Christina Hines",
+      "status": "called",
+      "source": "Election Monitor community results desk (AP-attributed entry)",
+      "sourceUrl": "https://github.com/lakerainier/election-monitor/blob/main/data/state.json",
+      "updatedAt": "2026-12-02T15:53:29.093Z"
+    },
+    "MN-01": {
+      "party": "D",
+      "name": "Jake Johnson",
       "status": "called",
       "source": "Election Monitor community results desk (AP-attributed entry)",
       "sourceUrl": "https://github.com/lakerainier/election-monitor/blob/main/data/state.json",
