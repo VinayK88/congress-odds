@@ -3,7 +3,7 @@
   "electionYear": 2026,
   "source": "https://election.lab.ufl.edu/early-vote/2026-early-voting/",
   "dataURL": "https://election.lab.ufl.edu/data-downloads/earlyvote/2026/US.csv",
-  "fetchedAt": "2026-12-04T18:49:29.546Z",
+  "fetchedAt": "2026-12-05T01:25:51.627Z",
   "rows": [
     {
       "code": "AK",
