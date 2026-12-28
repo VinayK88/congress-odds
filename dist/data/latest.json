@@ -7,7 +7,7 @@
         "chamber": "house",
         "source": "Polymarket",
         "url": "https://polymarket.com/event/which-party-will-win-the-house-in-2026",
-        "fetchedAt": "2026-12-28T11:47:09.283Z",
+        "fetchedAt": "2026-12-28T22:38:14.086Z",
         "priceMethod": "Yes outcome price",
         "parties": {
           "democratic": {
@@ -28,7 +28,7 @@
         "chamber": "senate",
         "source": "Polymarket",
         "url": "https://polymarket.com/event/which-party-will-win-the-senate-in-2026",
-        "fetchedAt": "2026-12-28T11:47:09.284Z",
+        "fetchedAt": "2026-12-28T22:38:14.085Z",
         "priceMethod": "Yes outcome price",
         "parties": {
           "democratic": {
@@ -133,7 +133,7 @@
         "chamber": "house",
         "source": "Manifold",
         "url": "https://manifold.markets/HillaryClinton/will-the-democrats-win-a-majority-i-ClQ6g6lntn",
-        "fetchedAt": "2026-12-28T11:47:09.448Z",
+        "fetchedAt": "2026-12-28T22:38:15.367Z",
         "priceMethod": "Play-money · independent Yes probabilities",
         "parties": {
           "democratic": {
@@ -154,7 +154,7 @@
         "chamber": "senate",
         "source": "Manifold",
         "url": "https://manifold.markets/BoltonBailey/will-democrats-lose-control-of-the",
-        "fetchedAt": "2026-12-28T11:47:09.398Z",
+        "fetchedAt": "2026-12-28T22:38:18.182Z",
         "priceMethod": "Play-money · independent Yes probabilities",
         "parties": {
           "democratic": {
@@ -174,8 +174,8 @@
     }
   },
   "errors": {
-    "kalshi/senate": "Missing Kalshi contract",
     "kalshi/house": "Missing Kalshi contract",
+    "kalshi/senate": "Missing Kalshi contract",
     "predictit/house": "Missing price",
     "predictit/senate": "Missing price"
   }
